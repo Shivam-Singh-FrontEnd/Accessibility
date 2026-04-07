@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Store</title>
+<style>
+body {
+color: white;
+margin: 0;
+padding: 0;
+background-color: #1e1e1e; /* Assuming a dark theme based on provided styles */
+font-family: circular, sans-serif; /* Applying the custom font */
+}
+
+.left {
+display: inline-block;
+position: absolute;
+left: 34px;
+top: 20px;
+}
+
+.left img {
+width: 91px;
+height: auto;
+}
+
+li:hover,
+h4:hover {
+background-color: red;
+}
+
+h4 {
+color: yellow;
+}
+</style>
+<style type="text/css">
+@font-face {
+font-weight: 400;
+font-style: normal;
+font-family: circular;
+src: url('https://lens.usercontent.google.com/image?vsrid=CIXzqJIHEAIYASIkNmYyYTAwN2MtMjZkZC00ZjYyLWE5YjctNzY2NGE4OTAzMmJiMgA&gsessionid=jss7OJoXoZnWeXO9VYeNe2OBPAMQGITe5NA2MlXDVN3oJH0efRjcVg') format('woff2');
+}
+
+@font-face {
+font-weight: 700;
+font-style: normal;
+font-family: circular;
+src: url('chrome-extension://liecbddmkiiihnedobmlmillhodjkdmb/fonts/CircularXXWeb-Bold.woff2') format('woff2');
+}
+</style>
+</head>
+
+<body>
+<div class="left">
+<img src="image/logos.png" alt="Book Store Logo">
+</div>
+<marquee direction="right" behavior="alternate" style="border: black 2px solid; font-size: 25px;">
+Accessibility🎧 Guidelines for Books✍:- Shivam Singh
+</marquee>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<ol style="font-size: 20px;">
+<li>Always use Epsilon for accessibility work.</li>
+<li>Please ensure that you have backed up your files.</li>
+<h4>Compare questions</h4>
+<ul style="list-style-type: square;">
+<li>Please create a <strong>.txt</strong> file of all the chapter questions given to you.</li>
+<li>After completing the work create another <strong>.txt</strong> file of the same chapter.</li>
+<li>Compare both the txt files and if you find any difference between the txt files please consult a colleague.</li>
+</ul>
+<li>
+<p>Tag Heading Text in Heading Structure</p>
+<p>Headings should be defined using native html tags for all the topics and sub-topics, this should be hierarchical <code>H1</code> &gt; <code>H2</code> &gt; <code>H3</code> &gt; <code>H4</code> &gt; <code>H5</code> &gt; <code>H6</code>.</p>
+<ul>
+<li>
+<p>Standard Questions: The question number is always automatically a Heading 1 so the first content heading level should be Heading 2 in standard questions.</p>
+</li>
+<li>
+<p>Section Break Questions: “Required Information” is automatically a Heading 2 so the first content level will need to be Heading 3.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Heading order on Section Break questions should start at a Heading Level 3. This is because the screen reader announces the question number as H1, “Required Information” as an H2. So the next level will be H3. This applies only on Section Break questions. On standard questions, the question number is read as an H1 and then the next level is H2. I updated this in questions 1-30 in your account. Could you please update the remaining questions in this bank and the others?</p>
+</li>
+<li>
+<p>Please add the code as shown below so that this reads as a “blank” where appearing “underline”</p>
+<p><code>&lt;span aria-hidden="true"&gt;_____&lt;/span&gt;&lt;span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;"&gt;Blank&lt;/span&gt;</code></p>
+</li>
+<li>
+<p>Play Button Tag: <code>&lt;span aria-hidden="true"&gt;►&lt;/span&gt;&lt;span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0;"&gt;Play&lt;/span&gt;</code></p>
+</li>
+<li>
+<p>Check all video descriptions, captions, and transcripts.</p>
+</li>
+<li>
+<p>List that is there but that list is not coding (We do list coding).</p>
+<ol>
+<li>This list coded wrong.</li>
+<li>This list coded wrong.</li>
+</ol>
+<ul>
+<li>list</li>
+</ul>
+</li>
+<li>
+<p>Create Comments Not in Chapter.</p>
+</li>
+<li>
+<p>Change tag in file <code>&lt;b&gt;&lt;/b&gt;</code> to <code>&lt;strong&gt;&lt;/strong&gt;</code>. <strong>*Example</strong>: <code>&lt;strong&gt;data&lt;/strong&gt;</code></p>
+<p>Change tag in file <code>&lt;i&gt;&lt;/i&gt;</code> to <code>&lt;em&gt;&lt;/em&gt;</code>. <strong>*Example</strong>: <code>&lt;em&gt;data&lt;/em&gt;</code></p>
+<p>Change tag in file <code>&lt;u&gt;&lt;/u&gt;</code> to <code>&lt;span style="text-decoration: underline;"&gt;&lt;/span&gt;</code>. <strong>*Example</strong>: <code>&lt;span style="text-decoration: underline;"&gt;data&lt;/span&gt;</code></p>
+<p>Change tag in file <code>&lt;s&gt;&lt;/s&gt;</code> to <code>&lt;span style="text-decoration: line-through;"&gt;&lt;/span&gt;</code>. <strong>*Example</strong>: <code>&lt;span style="text-decoration: line-through;"&gt;data&lt;/span&gt;</code></p>
+</li>
+<li>If you found any style in a list, please don't change the style. You can use this code: <code>&lt;ul style="list-style-type:none;"&gt;</code></li>
+<li>
+<p>We have noticed that when you are converting the equation figures into MathML/WIRS, figure coding is still in question with a comment. Please remove the figure coding and remove the unused media from the question. Due to this, we are getting issues in banks. If you have any questions, please discuss them with us.</p>
+<ul>
+<li>If data is in text, please check because data should be in <code>&lt;mtext&gt;</code>.</li>
+</ul>
+</li>
+<li>
+<p>Please be careful while inserting alt text in images. No junk characters should be in the alt-text. Please validate before saving the alt-text.</p>
+</li>
+<li>
+<p>Role presentation will take place in the table only if there is no heading for that table.</p>
+</li>
+<li>
+<p>Table summary is needed when there is a column/row merge. If so, then mail for a summary.</p>
+</li>
+<h4>All information about the <code>&lt;th&gt;</code> tag.</h4>
+<ul style="list-style-type: square;">
+<li>
+<p>In <code>&lt;th&gt;</code> always use <strong>color: inherit; background-color: inherit;</strong> because of removing black background color. If <code>&lt;th&gt;</code> already has a background color, then you can use only <strong>color: inherit;</strong></p>
+<p><strong>Example 1</strong></p>
+<pre><code>&lt;thead&gt;
+&lt;tr&gt;
+&lt;th style="color: inherit; background-color: inherit;"&gt;Data&lt;/th&gt;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;
+&lt;th style="color: inherit; background-color: inherit;"&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+</code></pre>
+</li>
+<li>
+<p>If <code>&lt;th&gt;</code> data is in a row, then you can use <strong>scope="col"</strong>. For example: <code>&lt;th scope="col"&gt;Your Data&lt;/th&gt;</code></p>
+</li>
+<li>
+<p>If <code>&lt;th&gt;</code> data is in a column, then you can use <strong>scope="row"</strong>. For example: <code>&lt;th scope="row"&gt;Your Data&lt;/th&gt;</code></p>
+</li>
+<li>
+<p>If <code>&lt;th&gt;</code> data is in colspan, then you can use <strong>scope="colgroup"</strong>. For example: <code>&lt;th scope="colgroup"&gt;Your Data&lt;/th&gt;</code></p>
+</li>
+<li>
+<p>If <code>&lt;th&gt;</code> data is in rowspan, then you can use <strong>scope="rowgroup"</strong>. For example: <code>&lt;th scope="rowgroup"&gt;Your Data&lt;/th&gt;</code></p>
+</li>
+<li>
+<p>If in <strong><code>&lt;th&gt;&amp;nbsp;&lt;/th&gt;</code></strong>, please convert <strong><code>&lt;th&gt;</code></strong> to <strong><code>&lt;td&gt;</code></strong>.</p>
+</li>
+</ul>
+<li>
+<p>The image which does not contain the question number has to be removed from the media file.</p>
+</li>
+<li>
+<p>Remove extra <code>&lt;br /&gt;</code> tags, but if there is no margin between two lines, then use <code>&lt;span style="display: block;"&gt;&lt;/span&gt;</code>.</p>
+</li>
+<li>
+<p>Check the accessibility tag of all questions.</p>
+<ol></ol>
+</li>
+</ol>
+<div id="loom-companion-mv3" ext-id="liecbddmkiiihnedobmlmillhodjkdmb">
+<section id="shadow-host-companion"></section>
+</div>
+<div id="magictool-ext" data-theme="dark"></div>
+</body>
+</html>
